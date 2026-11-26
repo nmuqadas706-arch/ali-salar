@@ -8,6 +8,9 @@
   <meta name="author" content="Ali Salar"/>
   <title>Ali Salar | Digital Growth Expert — Portfolio</title>
 
+  <!-- ══ Favicon ══ -->
+  <link rel="icon" type="image/svg+xml" href="assets/as-logo.svg"/>
+
   <!-- ══ Google Fonts: Plus Jakarta Sans ══ -->
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
@@ -47,8 +50,25 @@
   <div class="nav-inner">
 
     <!-- Brand -->
-    <a href="#hero" class="nav-brand" data-magnetic>
-      <span class="nb-a">ALI</span><span class="nb-s">&nbsp;SALAR</span>
+    <a href="#hero" class="nav-brand" data-magnetic aria-label="Ali Salar — Home">
+      <span class="as-monogram" aria-hidden="true">
+        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="navAsBlue" x1="12" y1="8" x2="54" y2="56" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#3B82F6"/>
+              <stop offset="100%" stop-color="#1769E0"/>
+            </linearGradient>
+          </defs>
+          <rect x="2" y="2" width="60" height="60" rx="14" fill="#080B12" fill-opacity="0.72" stroke="url(#navAsBlue)" stroke-width="2.2"/>
+          <path d="M14 47L26.5 16H31.5L38 32" stroke="#FFFFFF" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M19 37H31" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round"/>
+          <path d="M48.5 21.5C48.5 18.2 44.5 16 39.8 16C34.8 16 31.5 18.6 31.5 22.2C31.5 26 35.2 27.6 40.4 29.2C45.6 30.8 49.5 32.8 49.5 37.8C49.5 43.2 45 47 38.6 47C33.4 47 29.8 44.6 29 41.2" stroke="url(#navAsBlue)" stroke-width="4.4" stroke-linecap="round"/>
+        </svg>
+      </span>
+      <span class="brand-text">
+        <span class="brand-name"><span class="nb-a">ALI</span><span class="nb-s">&nbsp;SALAR</span></span>
+        <span class="brand-sub">DIGITAL MARKETING &amp; BUSINESS GROWTH</span>
+      </span>
     </a>
 
     <!-- Desktop links -->
@@ -290,158 +310,260 @@
       </p>
     </div>
 
-    <!-- Project cards — ScrollTrigger stagger reveal -->
+    <!-- Project cards — 9 Independent Client Cards (ScrollTrigger stagger reveal) -->
     <div class="work-grid" id="workGrid">
 
-      <!-- CARD 1: NAVTTC -->
+      <!-- CARD 1: Dewan University -->
       <article class="work-card" data-work-card>
         <div class="wc-top">
-          <span class="wc-badge">Featured — 10-Day Drive</span>
-          <span class="wc-industry">Skills Development</span>
+          <div class="wc-brand-lockup">
+            <span class="wc-monogram" aria-hidden="true">DU</span>
+            <span class="wc-industry">Education / University Admissions</span>
+          </div>
+        </div>
+        <div class="wc-visual" data-cursor-hover>
+          <div class="wc-visual-inner">
+            <div class="wc-icon-bg"><i class="fa-solid fa-university"></i></div>
+            <div class="wc-stats-overlay">
+              <div class="wco-stat"><span>1,500+</span><small>Admission Inquiries</small></div>
+              <div class="wco-stat"><span>700+</span><small>Confirmed Admissions</small></div>
+            </div>
+          </div>
+        </div>
+        <div class="wc-body">
+          <h3 class="wc-name">Dewan University</h3>
+          <p class="wc-role">Objective: Admission inquiries and student recruitment</p>
+          <p class="wc-desc">Planned and executed targeted digital admission campaigns focused on prospective university students and enrollment conversion.</p>
+          <ul class="wc-list">
+            <li>1,500+ admission inquiries generated</li>
+            <li>700+ confirmed student admissions</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- CARD 2: The Taurus School -->
+      <article class="work-card" data-work-card>
+        <div class="wc-top">
+          <div class="wc-brand-lockup">
+            <span class="wc-monogram" aria-hidden="true">TS</span>
+            <span class="wc-industry">Education</span>
+          </div>
+        </div>
+        <div class="wc-visual" data-cursor-hover>
+          <div class="wc-visual-inner">
+            <div class="wc-icon-bg"><i class="fa-solid fa-school"></i></div>
+            <div class="wc-stats-overlay">
+              <div class="wco-stat"><span>2,000+</span><small>Admission Inquiries</small></div>
+              <div class="wco-stat"><span>900+</span><small>Confirmed Admissions</small></div>
+            </div>
+          </div>
+        </div>
+        <div class="wc-body">
+          <h3 class="wc-name">The Taurus School</h3>
+          <p class="wc-role">Objective: Student admission campaigns</p>
+          <p class="wc-desc">Designed and managed school enrollment campaigns to drive qualified parent inquiries and convert them into confirmed admissions.</p>
+          <ul class="wc-list">
+            <li>2,000+ admission inquiries generated</li>
+            <li>900+ confirmed student admissions</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- CARD 3: NAVTTC (Taurus IT Institute) -->
+      <article class="work-card work-card-featured" data-work-card>
+        <div class="wc-top">
+          <div class="wc-brand-lockup">
+            <span class="wc-monogram" aria-hidden="true">NT</span>
+            <span class="wc-industry">Education / Skills Training</span>
+          </div>
+          <span class="wc-badge">10-Day Target Met</span>
         </div>
         <div class="wc-visual" data-cursor-hover>
           <div class="wc-visual-inner">
             <div class="wc-icon-bg"><i class="fa-solid fa-bolt"></i></div>
             <div class="wc-stats-overlay">
               <div class="wco-stat"><span>460</span><small>Confirmed Admissions</small></div>
-              <div class="wco-stat"><span>10</span><small>Days</small></div>
-              <div class="wco-stat"><span>PKR 100K</span><small>Ad Spend</small></div>
+              <div class="wco-stat"><span>10 Days</span><small>Campaign Duration</small></div>
+              <div class="wco-stat"><span>PKR 100,000</span><small>Advertising Spend</small></div>
             </div>
           </div>
         </div>
         <div class="wc-body">
-          <h3 class="wc-name">NAVTTC — Taurus IT Institute</h3>
-          <p class="wc-role">High-Velocity Admission Drive</p>
+          <h3 class="wc-name">NAVTTC (Taurus IT Institute)</h3>
+          <p class="wc-role">Objective: Free skills training admissions</p>
+          <p class="wc-desc">Executed a high-velocity, 10-day paid advertising drive under a PKR 100,000 budget, fulfilling the complete 460-admission target.</p>
           <ul class="wc-list">
-            <li>Full 460-student target achieved</li>
-            <li>Rapid-deployment paid advertising</li>
-            <li>10-day campaign timeline</li>
+            <li>460 confirmed admissions in 10 days</li>
+            <li>PKR 100,000 advertising spend</li>
+            <li>Complete target of 460 admissions achieved</li>
           </ul>
         </div>
       </article>
 
-      <!-- CARD 2: SWK -->
+      <!-- CARD 4: SWK (Sir Waqas Khan) -->
       <article class="work-card" data-work-card>
         <div class="wc-top">
-          <span class="wc-industry">Education</span>
+          <div class="wc-brand-lockup">
+            <span class="wc-monogram" aria-hidden="true">SWK</span>
+            <span class="wc-industry">Online Education / Training</span>
+          </div>
         </div>
         <div class="wc-visual" data-cursor-hover>
           <div class="wc-visual-inner">
             <div class="wc-icon-bg"><i class="fa-solid fa-chalkboard-teacher"></i></div>
             <div class="wc-stats-overlay">
-              <div class="wco-stat"><span>4,500+</span><small>Leads Generated</small></div>
-              <div class="wco-stat"><span>1,500+</span><small>Enrollments</small></div>
+              <div class="wco-stat"><span>4,500+</span><small>Leads</small></div>
+              <div class="wco-stat"><span>1,500+</span><small>Confirmed Enrollments</small></div>
             </div>
           </div>
         </div>
         <div class="wc-body">
-          <h3 class="wc-name">Sir Waqas Khan (SWK)</h3>
-          <p class="wc-role">Lead Generation & Enrollment</p>
+          <h3 class="wc-name">SWK (Sir Waqas Khan)</h3>
+          <p class="wc-role">Objective: Lead generation and course enrollments</p>
+          <p class="wc-desc">Built and scaled student acquisition campaigns supporting both online and in-person classes across multiple course intakes.</p>
           <ul class="wc-list">
-            <li>4,500+ verified leads</li>
+            <li>4,500+ leads generated</li>
             <li>1,500+ confirmed enrollments</li>
-            <li>Online & physical class campaigns</li>
+            <li>Online and in-person classes</li>
           </ul>
         </div>
       </article>
 
-      <!-- CARD 3: Dewan + Taurus combined -->
+      <!-- CARD 5: YADEA E-Bikes -->
       <article class="work-card" data-work-card>
         <div class="wc-top">
-          <span class="wc-industry">Education</span>
+          <div class="wc-brand-lockup">
+            <span class="wc-monogram" aria-hidden="true">YE</span>
+            <span class="wc-industry">Electric Mobility</span>
+          </div>
         </div>
         <div class="wc-visual" data-cursor-hover>
           <div class="wc-visual-inner">
-            <div class="wc-icon-bg"><i class="fa-solid fa-graduation-cap"></i></div>
+            <div class="wc-icon-bg"><i class="fa-solid fa-motorcycle"></i></div>
             <div class="wc-stats-overlay">
-              <div class="wco-stat"><span>3,500+</span><small>Total Inquiries</small></div>
-              <div class="wco-stat"><span>1,600+</span><small>Admissions</small></div>
+              <div class="wco-stat"><span>200,000+</span><small>Audience Reach</small></div>
+              <div class="wco-stat"><span>Karachi</span><small>Brand Awareness</small></div>
             </div>
           </div>
         </div>
         <div class="wc-body">
-          <h3 class="wc-name">Dewan University + Taurus School</h3>
-          <p class="wc-role">Student Recruitment Campaigns</p>
+          <h3 class="wc-name">YADEA E-Bikes</h3>
+          <p class="wc-role">Objective: Brand awareness in Karachi</p>
+          <p class="wc-desc">Managed a localized brand awareness campaign in Karachi focused on expanding digital visibility and electric mobility reach.</p>
           <ul class="wc-list">
-            <li>DU: 1,500+ inquiries · 700+ admissions</li>
-            <li>TTS: 2,000+ inquiries · 900+ admissions</li>
-            <li>Digital campaign strategy & execution</li>
+            <li>200,000+ audience reach in Karachi</li>
+            <li>Dedicated brand awareness campaign</li>
           </ul>
         </div>
       </article>
 
-      <!-- CARD 4: BednMatt (current) -->
-      <article class="work-card work-card-active" data-work-card>
-        <div class="wc-top">
-          <span class="wc-live-badge"><span class="live-dot"></span>Current</span>
-          <span class="wc-industry">E-commerce & Retail</span>
-        </div>
-        <div class="wc-visual" data-cursor-hover>
-          <div class="wc-visual-inner">
-            <div class="wc-icon-bg"><i class="fa-solid fa-store"></i></div>
-            <div class="wc-stats-overlay">
-              <div class="wco-stat"><span>Active</span><small>Manager Role</small></div>
-              <div class="wco-stat"><span>Multi</span><small>Channel Ops</small></div>
-            </div>
-          </div>
-        </div>
-        <div class="wc-body">
-          <h3 class="wc-name">BednMatt</h3>
-          <p class="wc-role">E-commerce & Digital Marketing Manager</p>
-          <ul class="wc-list">
-            <li>Shopify + Daraz store management</li>
-            <li>Meta Ads & Daraz Ads testing</li>
-            <li>Audience research & R&D support</li>
-          </ul>
-        </div>
-      </article>
-
-      <!-- CARD 5: Idrees + YADEA -->
+      <!-- CARD 6: The Luxor Banquet -->
       <article class="work-card" data-work-card>
         <div class="wc-top">
-          <span class="wc-industry">Electronics · E-mobility</span>
-        </div>
-        <div class="wc-visual" data-cursor-hover>
-          <div class="wc-visual-inner">
-            <div class="wc-icon-bg"><i class="fa-solid fa-eye"></i></div>
-            <div class="wc-stats-overlay">
-              <div class="wco-stat"><span>500K+</span><small>Views</small></div>
-              <div class="wco-stat"><span>200K+</span><small>Reach</small></div>
-            </div>
+          <div class="wc-brand-lockup">
+            <span class="wc-monogram" aria-hidden="true">LB</span>
+            <span class="wc-industry">Hospitality / Events</span>
           </div>
-        </div>
-        <div class="wc-body">
-          <h3 class="wc-name">Idrees Electronics + YADEA E-Bikes</h3>
-          <p class="wc-role">Brand Awareness Campaigns</p>
-          <ul class="wc-list">
-            <li>500K+ views — Idrees Electronics</li>
-            <li>200K+ audience reach — YADEA Karachi</li>
-            <li>Digital visibility & brand awareness</li>
-          </ul>
-        </div>
-      </article>
-
-      <!-- CARD 6: Luxor + Al-Reef -->
-      <article class="work-card" data-work-card>
-        <div class="wc-top">
-          <span class="wc-industry">Hospitality · Real Estate</span>
         </div>
         <div class="wc-visual" data-cursor-hover>
           <div class="wc-visual-inner">
             <div class="wc-icon-bg"><i class="fa-solid fa-champagne-glasses"></i></div>
             <div class="wc-stats-overlay">
-              <div class="wco-stat"><span>5,000+</span><small>Luxor Inquiries</small></div>
-              <div class="wco-stat"><span>500+</span><small>Al-Reef Inquiries</small></div>
+              <div class="wco-stat"><span>5,000+</span><small>Customer Inquiries</small></div>
+              <div class="wco-stat"><span>50+</span><small>Confirmed Customers</small></div>
             </div>
           </div>
         </div>
         <div class="wc-body">
-          <h3 class="wc-name">Luxor Banquet + Al-Reef Builders</h3>
-          <p class="wc-role">Lead Generation Campaigns</p>
+          <h3 class="wc-name">The Luxor Banquet</h3>
+          <p class="wc-role">Objective: Customer inquiries and bookings</p>
+          <p class="wc-desc">Executed event marketing and lead generation campaigns to capture high-intent venue inquiries and support banquet bookings.</p>
           <ul class="wc-list">
-            <li>5,000+ inquiries · 50+ customers — Luxor</li>
-            <li>500+ inquiries — Al-Reef (single campaign)</li>
-            <li>Event & real estate marketing</li>
+            <li>5,000+ customer inquiries</li>
+            <li>50+ confirmed customers</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- CARD 7: Al-Reef Builders -->
+      <article class="work-card" data-work-card>
+        <div class="wc-top">
+          <div class="wc-brand-lockup">
+            <span class="wc-monogram" aria-hidden="true">AR</span>
+            <span class="wc-industry">Real Estate / Construction</span>
+          </div>
+        </div>
+        <div class="wc-visual" data-cursor-hover>
+          <div class="wc-visual-inner">
+            <div class="wc-icon-bg"><i class="fa-solid fa-building-columns"></i></div>
+            <div class="wc-stats-overlay">
+              <div class="wco-stat"><span>500+</span><small>Inquiries (Single Campaign)</small></div>
+            </div>
+          </div>
+        </div>
+        <div class="wc-body">
+          <h3 class="wc-name">Al-Reef Builders</h3>
+          <p class="wc-role">Objective: Lead generation</p>
+          <p class="wc-desc">Structured and launched a targeted real estate lead generation campaign delivering prospective buyer and investor inquiries.</p>
+          <ul class="wc-list">
+            <li>500+ inquiries from a single campaign</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- CARD 8: Idrees Electronics -->
+      <article class="work-card" data-work-card>
+        <div class="wc-top">
+          <div class="wc-brand-lockup">
+            <span class="wc-monogram" aria-hidden="true">IE</span>
+            <span class="wc-industry">Electronics / Retail</span>
+          </div>
+        </div>
+        <div class="wc-visual" data-cursor-hover>
+          <div class="wc-visual-inner">
+            <div class="wc-icon-bg"><i class="fa-solid fa-tv"></i></div>
+            <div class="wc-stats-overlay">
+              <div class="wco-stat"><span>500,000+</span><small>Views</small></div>
+            </div>
+          </div>
+        </div>
+        <div class="wc-body">
+          <h3 class="wc-name">Idrees Electronics</h3>
+          <p class="wc-role">Objective: Brand awareness and audience engagement</p>
+          <p class="wc-desc">Drove broad digital visibility and audience engagement through targeted video and brand awareness campaigns.</p>
+          <ul class="wc-list">
+            <li>500,000+ views achieved</li>
+            <li>Brand awareness &amp; audience engagement</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- CARD 9: BednMatt -->
+      <article class="work-card work-card-active" data-work-card>
+        <div class="wc-top">
+          <div class="wc-brand-lockup">
+            <span class="wc-monogram" aria-hidden="true">BM</span>
+            <span class="wc-industry">E-commerce / Home &amp; Bedding</span>
+          </div>
+          <span class="wc-live-badge"><span class="live-dot"></span>Current</span>
+        </div>
+        <div class="wc-visual" data-cursor-hover>
+          <div class="wc-visual-inner">
+            <div class="wc-icon-bg"><i class="fa-solid fa-store"></i></div>
+            <div class="wc-stats-overlay">
+              <div class="wco-stat"><span>Shopify &amp; Daraz</span><small>Multi-Channel Store Ops</small></div>
+            </div>
+          </div>
+        </div>
+        <div class="wc-body">
+          <h3 class="wc-name">BednMatt</h3>
+          <p class="wc-role">Role: E-commerce &amp; Digital Marketing Manager</p>
+          <p class="wc-desc">Managing end-to-end e-commerce operations, marketplace storefronts, paid ad testing, and audience research.</p>
+          <ul class="wc-list">
+            <li>Shopify store &amp; Daraz store management</li>
+            <li>Social media management &amp; audience research</li>
+            <li>Meta Ads and Daraz Ads testing</li>
+            <li>Research and development</li>
           </ul>
         </div>
       </article>
@@ -723,7 +845,26 @@
   <!-- Footer bar -->
   <div class="footer-bar">
     <div class="container footer-bar-inner">
-      <span class="footer-name">ALI <span class="accent">SALAR</span></span>
+      <a href="#hero" class="footer-brand" aria-label="Ali Salar — Back to top">
+        <span class="as-monogram as-monogram-sm" aria-hidden="true">
+          <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="footAsBlue" x1="12" y1="8" x2="54" y2="56" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#3B82F6"/>
+                <stop offset="100%" stop-color="#1769E0"/>
+              </linearGradient>
+            </defs>
+            <rect x="2" y="2" width="60" height="60" rx="14" fill="#080B12" fill-opacity="0.72" stroke="url(#footAsBlue)" stroke-width="2.2"/>
+            <path d="M14 47L26.5 16H31.5L38 32" stroke="#FFFFFF" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M19 37H31" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round"/>
+            <path d="M48.5 21.5C48.5 18.2 44.5 16 39.8 16C34.8 16 31.5 18.6 31.5 22.2C31.5 26 35.2 27.6 40.4 29.2C45.6 30.8 49.5 32.8 49.5 37.8C49.5 43.2 45 47 38.6 47C33.4 47 29.8 44.6 29 41.2" stroke="url(#footAsBlue)" stroke-width="4.4" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="footer-name">ALI <span class="accent">SALAR</span></span>
+          <span class="brand-sub">DIGITAL MARKETING &amp; BUSINESS GROWTH</span>
+        </span>
+      </a>
       <nav class="footer-nav" aria-label="Footer links">
         <a href="#about">About</a>
         <a href="#work">Work</a>

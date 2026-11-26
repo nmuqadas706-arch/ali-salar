@@ -140,10 +140,30 @@ button { font-family: inherit; background: none; border: none; cursor: pointer; 
   display: flex; align-items: center; justify-content: space-between; gap: 24px;
 }
 .nav-brand {
-  font-size: 1.25rem; font-weight: 900; letter-spacing: 0.08em; white-space: nowrap;
-  display: inline-flex; align-items: center;
+  display: inline-flex; align-items: center; gap: 12px;
+  white-space: nowrap;
+}
+.as-monogram {
+  width: 40px; height: 40px; flex-shrink: 0;
+  display: inline-flex; align-items: center; justify-content: center;
+  border-radius: 10px;
+  box-shadow: 0 0 18px rgba(59, 130, 246, 0.28);
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+.as-monogram svg { width: 100%; height: 100%; display: block; }
+.nav-brand:hover .as-monogram {
+  box-shadow: 0 0 26px rgba(59, 130, 246, 0.5);
+}
+.as-monogram-sm { width: 34px; height: 34px; }
+.brand-text { display: flex; flex-direction: column; line-height: 1.1; }
+.brand-name {
+  font-size: 1.05rem; font-weight: 900; letter-spacing: 0.1em; color: var(--white);
 }
 .nb-s { color: var(--electric); }
+.brand-sub {
+  font-size: 0.56rem; font-weight: 700; letter-spacing: 0.16em;
+  color: var(--grey); margin-top: 3px;
+}
 
 .nav-links { display: flex; align-items: center; gap: 6px; }
 .nl {
@@ -450,23 +470,35 @@ button { font-family: inherit; background: none; border: none; cursor: pointer; 
   display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px;
 }
 .work-card {
-  background: rgba(8, 11, 18, 0.75);
-  border: 1px solid rgba(59, 130, 246, 0.14);
+  background: rgba(8, 11, 18, 0.78);
+  border: 1px solid rgba(59, 130, 246, 0.15);
   border-radius: var(--r-lg);
   padding: 24px;
-  display: flex; flex-direction: column; gap: 18px;
+  display: flex; flex-direction: column; gap: 16px;
   will-change: transform, opacity;
-  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.35s ease, box-shadow 0.35s ease;
 }
 .work-card:hover {
-  border-color: rgba(59, 130, 246, 0.42);
-  box-shadow: 0 20px 54px rgba(0, 0, 0, 0.5), 0 0 28px rgba(23, 105, 224, 0.15);
+  transform: translateY(-6px);
+  border-color: rgba(59, 130, 246, 0.48);
+  box-shadow: 0 22px 56px rgba(0, 0, 0, 0.55), 0 0 34px rgba(23, 105, 224, 0.22);
 }
-.work-card-active { border-color: rgba(34, 197, 94, 0.3); }
+.work-card-featured { border-color: rgba(59, 130, 246, 0.32); }
+.work-card-active { border-color: rgba(34, 197, 94, 0.32); }
 
-.wc-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+.wc-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.wc-brand-lockup { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.wc-monogram {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-width: 34px; height: 34px; padding: 0 8px;
+  border-radius: 8px;
+  background: rgba(23, 105, 224, 0.14);
+  border: 1px solid rgba(59, 130, 246, 0.32);
+  font-size: 0.74rem; font-weight: 900; letter-spacing: 0.08em;
+  color: var(--white);
+}
 .wc-badge {
-  font-size: 0.68rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase;
+  font-size: 0.66rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase;
   background: var(--electric); color: var(--black);
   padding: 4px 10px; border-radius: 4px;
 }
@@ -480,12 +512,11 @@ button { font-family: inherit; background: none; border: none; cursor: pointer; 
   background: var(--green); box-shadow: 0 0 8px var(--green);
 }
 .wc-industry {
-  font-size: 0.7rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+  font-size: 0.68rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
   color: var(--electric);
   background: rgba(59, 130, 246, 0.1);
   border: 1px solid rgba(59, 130, 246, 0.22);
   padding: 4px 10px; border-radius: 99px;
-  margin-left: auto;
 }
 
 .wc-visual {
@@ -512,8 +543,9 @@ button { font-family: inherit; background: none; border: none; cursor: pointer; 
 .wco-stat small { font-size: 0.72rem; color: var(--grey); margin-top: 3px; }
 
 .wc-name { font-size: 1.14rem; font-weight: 800; color: var(--white); margin-bottom: 4px; }
-.wc-role { font-size: 0.86rem; color: var(--electric); font-weight: 600; margin-bottom: 14px; }
-.wc-list { display: flex; flex-direction: column; gap: 7px; }
+.wc-role { font-size: 0.85rem; color: var(--electric); font-weight: 600; margin-bottom: 10px; }
+.wc-desc { font-size: 0.85rem; color: var(--grey); line-height: 1.55; margin-bottom: 14px; }
+.wc-list { display: flex; flex-direction: column; gap: 7px; margin-top: auto; }
 .wc-list li {
   font-size: 0.85rem; color: var(--grey); padding-left: 16px; position: relative;
 }
@@ -676,7 +708,10 @@ a.cd-val:hover { color: var(--electric); }
 .footer-bar-inner {
   display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px;
 }
-.footer-name { font-size: 1.05rem; font-weight: 900; letter-spacing: 0.08em; }
+.footer-brand {
+  display: inline-flex; align-items: center; gap: 11px;
+}
+.footer-name { font-size: 1rem; font-weight: 900; letter-spacing: 0.08em; }
 .footer-nav { display: flex; flex-wrap: wrap; gap: 20px; }
 .footer-nav a { font-size: 0.86rem; color: var(--grey); transition: color 0.2s; }
 .footer-nav a:hover { color: var(--electric); }
@@ -722,15 +757,21 @@ a.cd-val:hover { color: var(--electric); }
 
   .about-grid { grid-template-columns: 1fr; gap: 48px; }
   .about-pill-card { right: 12px; bottom: -14px; }
-  .work-grid { grid-template-columns: 1fr; }
   .exp-grid { grid-template-columns: 1fr; }
   .tl-item { grid-template-columns: 1fr; gap: 10px; }
   .tl-year { text-align: left; padding-top: 0; }
   .tl-connector { display: none; }
 }
 
+@media (max-width: 640px) {
+  .work-grid { grid-template-columns: 1fr; }
+}
+
 @media (max-width: 560px) {
   :root { --sp-section: 64px 0; }
+  .as-monogram { width: 34px; height: 34px; }
+  .brand-name { font-size: 0.94rem; }
+  .brand-sub { font-size: 0.48rem; letter-spacing: 0.1em; }
   .portrait-frame { width: 260px; height: 320px; }
   .portrait-rings, .stat-pill { display: none; }
   .ach-grid { grid-template-columns: repeat(2, 1fr); }

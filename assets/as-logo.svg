@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="asBlue" x1="12" y1="8" x2="54" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#1769E0"/>
+    </linearGradient>
+    <filter id="blueGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="0" stdDeviation="2.5" flood-color="#3B82F6" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+  <!-- Dark transparent frame -->
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#080B12" fill-opacity="0.88" stroke="url(#asBlue)" stroke-width="2"/>
+  <!-- Stylized 'A' in Pure White -->
+  <path d="M14 47L26.5 16H31.5L38 32" stroke="#FFFFFF" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M19 37H31" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round"/>
+  <!-- Intertwined 'S' in Royal/Electric Blue -->
+  <path d="M48.5 21.5C48.5 18.2 44.5 16 39.8 16C34.8 16 31.5 18.6 31.5 22.2C31.5 26 35.2 27.6 40.4 29.2C45.6 30.8 49.5 32.8 49.5 37.8C49.5 43.2 45 47 38.6 47C33.4 47 29.8 44.6 29 41.2"
+        stroke="url(#asBlue)" stroke-width="4.4" stroke-linecap="round" filter="url(#blueGlow)"/>
+</svg>
