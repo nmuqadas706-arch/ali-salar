@@ -3,681 +3,604 @@
 <head>
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <meta name="description" content="Ali Salar — Digital Marketing Specialist, Business Development Professional, E-commerce Manager & Business Growth Advisor. Karachi, Pakistan."/>
-  <meta name="keywords" content="Ali Salar, Digital Marketing, Business Development, E-commerce, Lead Generation, Meta Ads, Karachi Pakistan"/>
+  <meta name="description" content="Ali Salar — Digital Marketing Specialist, Business Development Professional & E-commerce Manager. Karachi, Pakistan."/>
+  <meta name="keywords" content="Ali Salar, Digital Marketing, Business Development, Lead Generation, E-commerce, Meta Ads, Karachi"/>
   <meta name="author" content="Ali Salar"/>
-  <meta property="og:title" content="Ali Salar — Premium Executive Portfolio"/>
-  <meta property="og:description" content="Turning Business Vision Into Measurable Growth."/>
-  <meta property="og:type" content="website"/>
-  <title>Ali Salar | Digital Marketing & Business Development Expert</title>
+  <title>Ali Salar | Digital Growth Expert — Portfolio</title>
 
-  <!-- Google Fonts -->
+  <!-- ══ Google Fonts: Plus Jakarta Sans ══ -->
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400&display=swap" rel="stylesheet"/>
 
-  <!-- Font Awesome 6 -->
+  <!-- ══ Font Awesome 6 ══ -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous"/>
 
-  <!-- Main Stylesheet -->
+  <!-- ══ Main Stylesheet ══ -->
   <link rel="stylesheet" href="css/style.css"/>
 </head>
-<body>
+<body class="is-loading">
 
-<!-- ░░░ CURSOR GLOW ░░░ -->
-<div id="cursor-glow" aria-hidden="true"></div>
-
-<!-- ░░░ PAGE LOADER ░░░ -->
-<div id="page-loader" aria-hidden="true">
-  <div class="loader-content">
+<!-- ══════════════════════════════════════════════
+     PAGE LOADER
+══════════════════════════════════════════════════ -->
+<div id="loader" aria-hidden="true">
+  <div class="loader-inner">
     <div class="loader-logo">
-      <span class="ll-a">A</span><span class="ll-s">S</span>
+      <span>A</span><span class="accent">S</span>
     </div>
-    <div class="loader-track"><div class="loader-progress"></div></div>
-    <p class="loader-tagline">Crafting Excellence…</p>
+    <div class="loader-bar-wrap"><div class="loader-bar"></div></div>
   </div>
 </div>
 
-<!-- ░░░ SCROLL PROGRESS BAR ░░░ -->
-<div id="scroll-bar" aria-hidden="true"></div>
+<!-- ══════════════════════════════════════════════
+     CUSTOM CURSOR
+══════════════════════════════════════════════════ -->
+<div id="cursor"       aria-hidden="true"></div>
+<div id="cursor-dot"   aria-hidden="true"></div>
+<div id="cursor-label" aria-hidden="true">View</div>
 
-<!-- ░░░ NAVIGATION ░░░ -->
-<header id="header">
-  <nav class="nav-wrap" role="navigation" aria-label="Main Navigation">
-    <a href="#hero" class="nav-brand" aria-label="Ali Salar Home">
-      <span>ALI</span> <span class="brand-accent">SALAR</span>
+<!-- ══════════════════════════════════════════════
+     NAV — fades in AFTER hero timeline completes
+══════════════════════════════════════════════════ -->
+<header id="nav" aria-label="Primary Navigation">
+  <div class="nav-inner">
+
+    <!-- Brand -->
+    <a href="#hero" class="nav-brand" data-magnetic>
+      <span class="nb-a">ALI</span><span class="nb-s">&nbsp;SALAR</span>
     </a>
 
-    <ul class="nav-menu" id="navMenu" role="list">
-      <li><a href="#hero"         class="nav-item active">Home</a></li>
-      <li><a href="#about"        class="nav-item">About</a></li>
-      <li><a href="#achievements" class="nav-item">Achievements</a></li>
-      <li><a href="#portfolio"    class="nav-item">Portfolio</a></li>
-      <li><a href="#experience"   class="nav-item">Experience</a></li>
-      <li><a href="#expertise"    class="nav-item">Expertise</a></li>
-      <li><a href="#contact"      class="nav-item">Contact</a></li>
-    </ul>
+    <!-- Desktop links -->
+    <nav class="nav-links" role="navigation">
+      <a href="#about"        class="nl" data-magnetic>About</a>
+      <a href="#work"         class="nl" data-magnetic>Work</a>
+      <a href="#achievements" class="nl" data-magnetic>Results</a>
+      <a href="#experience"   class="nl" data-magnetic>Experience</a>
+      <a href="#expertise"    class="nl" data-magnetic>Expertise</a>
+      <a href="#contact"      class="nl" data-magnetic>Contact</a>
+    </nav>
 
-    <a href="#contact" class="nav-cta">Let's Connect <i class="fa-solid fa-arrow-right"></i></a>
+    <!-- CTA -->
+    <a href="#contact" class="nav-cta magnetic-btn" data-magnetic>
+      <span>Let's Talk</span>
+    </a>
 
-    <button class="burger" id="burger" aria-label="Toggle Menu" aria-expanded="false" aria-controls="navMenu">
-      <span></span><span></span><span></span>
+    <!-- Burger -->
+    <button class="burger" id="burger" aria-label="Toggle Menu" aria-expanded="false">
+      <span class="b-line b-top"></span>
+      <span class="b-line b-mid"></span>
+      <span class="b-line b-bot"></span>
     </button>
-  </nav>
+
+  </div>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <a href="#about"        class="mm-link">About</a>
+    <a href="#work"         class="mm-link">Work</a>
+    <a href="#achievements" class="mm-link">Results</a>
+    <a href="#experience"   class="mm-link">Experience</a>
+    <a href="#expertise"    class="mm-link">Expertise</a>
+    <a href="#contact"      class="mm-link">Contact</a>
+  </div>
 </header>
 
-<!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+<!-- ══════════════════════════════════════════════
      HERO SECTION
-░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+     Data attributes drive GSAP clip-path text reveal
+══════════════════════════════════════════════════ -->
 <section id="hero">
 
-  <!-- Animated canvas background -->
-  <canvas id="hero-canvas" aria-hidden="true"></canvas>
+  <!-- Noise / grid texture overlay -->
+  <div class="hero-noise"   aria-hidden="true"></div>
+  <div class="hero-grid"    aria-hidden="true"></div>
 
-  <!-- Orbs / ambient light -->
-  <div class="orb orb-1" aria-hidden="true"></div>
-  <div class="orb orb-2" aria-hidden="true"></div>
-  <div class="orb orb-3" aria-hidden="true"></div>
+  <!-- Ambient orbs -->
+  <div class="orb o1" aria-hidden="true"></div>
+  <div class="orb o2" aria-hidden="true"></div>
 
-  <!-- Grid overlay -->
-  <div class="hero-grid" aria-hidden="true"></div>
+  <div class="hero-layout">
 
-  <div class="hero-container">
-
-    <!-- LEFT: Text -->
+    <!-- LEFT: Text block -->
     <div class="hero-text">
-      <div class="hero-badge reveal-up delay-1">
-        <span class="badge-pulse"></span>
-        Open to Strategic Partnerships
+
+      <!-- Eyebrow / badge — slides in from bottom, masked -->
+      <div class="hero-eyebrow mask-wrap">
+        <span class="mask-inner" data-hero-badge>
+          <span class="eyebrow-dot"></span>
+          Available for Strategic Partnerships
+        </span>
       </div>
 
-      <h1 class="hero-name">
-        <span class="name-line reveal-up delay-2">ALI</span>
-        <span class="name-line name-stroke reveal-up delay-3">SALAR</span>
+      <!-- Main headline — each word is individually masked for staggered reveal -->
+      <h1 class="hero-headline" aria-label="Turning Business Vision Into Measurable Growth">
+        <span class="line-wrap"><span class="line-inner" data-hero-line>Turning</span></span>
+        <span class="line-wrap"><span class="line-inner" data-hero-line>Business</span></span>
+        <span class="line-wrap hero-line-accent">
+          <span class="line-inner accent-text" data-hero-line>Vision</span>
+        </span>
+        <span class="line-wrap"><span class="line-inner" data-hero-line>Into</span></span>
+        <span class="line-wrap"><span class="line-inner" data-hero-line>Measurable</span></span>
+        <span class="line-wrap"><span class="line-inner" data-hero-line>Growth.</span></span>
       </h1>
 
-      <div class="hero-typing reveal-up delay-4">
-        <span class="static-role">I am a&nbsp;</span>
-        <span id="typed-text" class="typed-text"></span>
-        <span class="cursor-blink">|</span>
-      </div>
-
-      <p class="hero-desc reveal-up delay-5">
-        Helping businesses build stronger brands, generate qualified leads, improve digital performance,
-        and develop scalable operations through strategic marketing and business development.
+      <!-- Subtitle — fades in -->
+      <p class="hero-sub" data-hero-sub>
+        Digital Marketing Specialist · Business Development Professional<br/>
+        E-commerce Manager · Business Growth Advisor
       </p>
 
-      <div class="hero-actions reveal-up delay-6">
-        <a href="#portfolio" class="btn-primary">
-          Explore My Work <i class="fa-solid fa-arrow-right"></i>
+      <!-- CTA row — slides up -->
+      <div class="hero-ctas" data-hero-ctas>
+        <a href="#work" class="btn-primary magnetic-btn" data-magnetic>
+          <span class="btn-text">Explore My Work</span>
+          <span class="btn-icon"><i class="fa-solid fa-arrow-right"></i></span>
         </a>
-        <a href="#contact" class="btn-outline">
-          Contact Me
+        <a href="#contact" class="btn-ghost magnetic-btn" data-magnetic>
+          <span class="btn-text">Contact Me</span>
         </a>
       </div>
 
-      <div class="hero-socials reveal-up delay-7">
-        <a href="https://www.linkedin.com/in/ali-salar-58a7093a2/" target="_blank" rel="noopener" class="soc-link" aria-label="LinkedIn">
+      <!-- Socials -->
+      <div class="hero-socials" data-hero-socials>
+        <a href="https://www.linkedin.com/in/ali-salar-58a7093a2/" target="_blank" rel="noopener" class="soc magnetic-btn" data-magnetic aria-label="LinkedIn">
           <i class="fa-brands fa-linkedin-in"></i>
         </a>
-        <a href="https://wa.me/923092586123" target="_blank" rel="noopener" class="soc-link" aria-label="WhatsApp">
+        <a href="https://wa.me/923092586123" target="_blank" rel="noopener" class="soc magnetic-btn" data-magnetic aria-label="WhatsApp">
           <i class="fa-brands fa-whatsapp"></i>
         </a>
-        <a href="mailto:alisalarpro@gmail.com" class="soc-link" aria-label="Email">
+        <a href="mailto:alisalarpro@gmail.com" class="soc magnetic-btn" data-magnetic aria-label="Email">
           <i class="fa-solid fa-envelope"></i>
         </a>
       </div>
+
     </div>
 
-    <!-- RIGHT: Photo -->
-    <div class="hero-photo-wrap reveal-left delay-3">
-      <div class="photo-glow"   aria-hidden="true"></div>
-      <div class="photo-ring-1" aria-hidden="true"></div>
-      <div class="photo-ring-2" aria-hidden="true"></div>
-      <div class="photo-frame">
+    <!-- RIGHT: Portrait -->
+    <div class="hero-portrait" data-hero-portrait>
+      <div class="portrait-glow"   aria-hidden="true"></div>
+      <div class="portrait-rings"  aria-hidden="true">
+        <div class="p-ring r1"></div>
+        <div class="p-ring r2"></div>
+      </div>
+      <div class="portrait-frame">
+        <!-- clip-path reveal starts at inset(100% 0 0 0) → inset(0% 0 0 0) -->
         <img src="assets/hero-photo.jpeg"
              alt="Ali Salar — Digital Marketing & Business Development Expert"
-             class="hero-photo" loading="eager"/>
+             class="portrait-img" loading="eager"/>
       </div>
-
-      <!-- Floating mini-cards -->
-      <div class="float-card fc-top" aria-hidden="true">
+      <!-- Floating stat cards -->
+      <div class="stat-pill sp1" aria-hidden="true" data-hero-pill>
         <i class="fa-solid fa-chart-line"></i>
-        <div>
-          <strong>500K+</strong>
-          <span>Audience Reached</span>
-        </div>
+        <div><strong>500K+</strong><span>Audience Reached</span></div>
       </div>
-      <div class="float-card fc-bot" aria-hidden="true">
+      <div class="stat-pill sp2" aria-hidden="true" data-hero-pill>
         <i class="fa-solid fa-users"></i>
-        <div>
-          <strong>4,500+</strong>
-          <span>Leads Generated</span>
-        </div>
+        <div><strong>4,500+</strong><span>Leads Generated</span></div>
       </div>
     </div>
+
   </div>
 
-  <!-- Scroll hint -->
-  <div class="scroll-hint" aria-hidden="true">
-    <span>Scroll Down</span>
-    <div class="sh-line"><div class="sh-dot"></div></div>
+  <!-- Scroll cue -->
+  <div class="scroll-cue" data-hero-scroll aria-hidden="true">
+    <div class="sc-wheel"><div class="sc-dot"></div></div>
+    <span>Scroll</span>
   </div>
+
 </section>
 
-<!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
-     ABOUT SECTION
-░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+<!-- ══════════════════════════════════════════════
+     ABOUT + SKILLS MARQUEE
+══════════════════════════════════════════════════ -->
 <section id="about" class="section">
-  <div class="section-bg-glow" aria-hidden="true"></div>
   <div class="container">
 
-    <div class="sec-label animate-in">Who I Am</div>
-    <h2 class="sec-title animate-in">About <em>Me</em></h2>
+    <!-- Section eyebrow -->
+    <div class="eyebrow-row">
+      <span class="eyebrow-tag" data-reveal>Who I Am</span>
+    </div>
 
     <div class="about-grid">
 
-      <!-- Photo col -->
-      <div class="about-img-col animate-in-left">
-        <div class="about-img-wrap">
-          <img src="assets/about-photo.jpeg" alt="Ali Salar Professional Portrait" class="about-img" loading="lazy"/>
-          <div class="about-img-sheen" aria-hidden="true"></div>
+      <!-- Photo -->
+      <div class="about-photo-col" data-reveal-left>
+        <div class="about-photo-wrap">
+          <img src="assets/hero-photo.jpeg" alt="Ali Salar Professional" class="about-photo" loading="lazy"/>
+          <div class="about-photo-overlay" aria-hidden="true"></div>
         </div>
-        <div class="about-pill">
-          <i class="fa-solid fa-clock"></i>
-          <div><strong>2+ Years</strong><span>Digital Marketing</span></div>
-        </div>
-        <div class="about-pill about-pill-2">
+        <div class="about-pill-card" data-reveal>
           <i class="fa-solid fa-briefcase"></i>
           <div><strong>Multi-Role</strong><span>Manager · Advisor · Expert</span></div>
         </div>
       </div>
 
-      <!-- Text col -->
-      <div class="about-text-col animate-in-right">
-        <p class="about-lead">
-          A results-driven digital marketing and business development professional with proven expertise across diverse industries.
+      <!-- Text -->
+      <div class="about-text-col">
+        <h2 class="section-title" data-split-reveal>
+          Digital Growth<br/><em>Architect</em>
+        </h2>
+        <p class="about-lead" data-reveal>
+          A results-driven digital marketing and business development professional
+          with proven expertise across diverse industries.
         </p>
-        <p class="about-body">
+        <p class="about-body" data-reveal>
           With <strong>2+ years of digital marketing experience</strong> and <strong>1+ year with Groow Digital Studio</strong>
-          across managerial, advisory, and digital marketing roles, I bring strategic depth and operational precision to every engagement.
-          My tenure as <strong>Assistant Manager at Modaway Garments Sourcing</strong> (~2 years) built a strong foundation in cross-functional operations.
+          across managerial, advisory, and digital marketing roles, I bring strategic depth and operational precision
+          to every engagement. My tenure as <strong>Assistant Manager at Modaway Garments Sourcing</strong> (~2 years)
+          built a strong foundation in cross-functional operations.
         </p>
-        <p class="about-body">
-          Experienced in planning and executing campaigns, generating leads and student admissions, building brand awareness,
-          managing e-commerce operations, advising on business growth, and translating business requirements into digital platform
-          workflows and development plans.
+        <p class="about-body" data-reveal>
+          Experienced in planning and executing digital campaigns, generating leads and student admissions,
+          building brand awareness, managing e-commerce operations, advising on business growth, and translating
+          business requirements into digital platform workflows.
         </p>
 
-        <!-- Industry tags -->
-        <div class="industry-tags animate-in">
+        <!-- Industry pills -->
+        <div class="about-tags" data-reveal>
           <span>Education</span><span>Legal Tech</span><span>E-commerce</span>
           <span>Retail</span><span>Hospitality</span><span>Real Estate</span>
           <span>Electronics</span><span>E-mobility</span><span>Digital Services</span>
         </div>
-
-        <!-- Three info blocks -->
-        <div class="about-blocks">
-          <div class="ab-block animate-in">
-            <div class="ab-icon"><i class="fa-solid fa-bullseye"></i></div>
-            <h4>Results-Driven</h4>
-            <p>Qualified leads, confirmed enrollments and audience reach at scale across multiple campaigns.</p>
-          </div>
-          <div class="ab-block animate-in">
-            <div class="ab-icon"><i class="fa-solid fa-layer-group"></i></div>
-            <h4>Multi-Disciplinary</h4>
-            <p>Operated as marketer, manager, advisor and digital consultant — bringing strategic and operational depth.</p>
-          </div>
-          <div class="ab-block animate-in">
-            <div class="ab-icon"><i class="fa-solid fa-globe"></i></div>
-            <h4>Cross-Industry</h4>
-            <p>Served clients spanning education, e-commerce, real estate, hospitality, electronics and e-mobility.</p>
-          </div>
-        </div>
       </div>
     </div>
   </div>
+
+  <!-- ── SKILLS MARQUEE (GSAP infinite scroll) ── -->
+  <div class="marquee-section" aria-hidden="true">
+    <div class="marquee-track" id="marqueeTrack">
+      <!-- Duplicated for seamless loop — GSAP handles x offset -->
+      <div class="marquee-inner" id="marqueeInner">
+        <span>Digital Marketing Strategy</span><span class="sep">✦</span>
+        <span>Meta Ads & Paid Advertising</span><span class="sep">✦</span>
+        <span>Lead Generation</span><span class="sep">✦</span>
+        <span>Customer Acquisition</span><span class="sep">✦</span>
+        <span>Social Media Management</span><span class="sep">✦</span>
+        <span>Shopify Store Management</span><span class="sep">✦</span>
+        <span>Daraz Store Management</span><span class="sep">✦</span>
+        <span>E-commerce Operations</span><span class="sep">✦</span>
+        <span>Business Development</span><span class="sep">✦</span>
+        <span>Business Advisory</span><span class="sep">✦</span>
+        <span>Platform Architecture Planning</span><span class="sep">✦</span>
+        <span>Workflow Development</span><span class="sep">✦</span>
+        <span>Business Model Structuring</span><span class="sep">✦</span>
+        <span>Campaign Planning & Optimization</span><span class="sep">✦</span>
+        <!-- Clone set — JS duplicates this automatically -->
+      </div>
+    </div>
+  </div>
+
 </section>
 
-<!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
-     ACHIEVEMENTS SECTION
-░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
-<section id="achievements" class="section section-dark">
-  <div class="achievements-bg" aria-hidden="true"></div>
+<!-- ══════════════════════════════════════════════
+     SELECTED WORK (Horizontal Pin OR Grid)
+     ScrollTrigger reveals + magnetic hover
+══════════════════════════════════════════════════ -->
+<section id="work" class="section section-dark">
   <div class="container">
 
-    <div class="sec-label animate-in">By The Numbers</div>
-    <h2 class="sec-title animate-in">Performance & <em>Achievements</em></h2>
-    <p class="sec-desc animate-in">
-      Real results from real campaigns. Each metric below reflects a reported outcome—
-      inquiries, enrollments, reach and views are distinct categories, not equivalent metrics.
-    </p>
-
-    <!-- GROUP: Dewan University -->
-    <div class="ach-group animate-in">
-      <div class="ach-group-label"><i class="fa-solid fa-university"></i> Dewan University</div>
-      <div class="ach-row">
-        <div class="ach-card">
-          <div class="ach-icon"><i class="fa-solid fa-bell"></i></div>
-          <div class="ach-num" data-target="1500" data-suffix="+">0</div>
-          <div class="ach-metric">Admission Inquiries</div>
-          <div class="ach-type">Lead / Inquiry</div>
-        </div>
-        <div class="ach-card featured">
-          <div class="ach-icon"><i class="fa-solid fa-graduation-cap"></i></div>
-          <div class="ach-num" data-target="700" data-suffix="+">0</div>
-          <div class="ach-metric">Confirmed Admissions</div>
-          <div class="ach-type">Enrollment</div>
-        </div>
+    <div class="work-header">
+      <div>
+        <span class="eyebrow-tag" data-reveal>Selected Work</span>
+        <h2 class="section-title" data-split-reveal>Client <em>Portfolio</em></h2>
       </div>
+      <p class="work-desc" data-reveal>
+        Real campaigns. Real results. Each project below represents a verified marketing or business engagement.
+      </p>
     </div>
 
-    <!-- GROUP: The Taurus School -->
-    <div class="ach-group animate-in">
-      <div class="ach-group-label"><i class="fa-solid fa-school"></i> The Taurus School</div>
-      <div class="ach-row">
-        <div class="ach-card">
-          <div class="ach-icon"><i class="fa-solid fa-bell"></i></div>
-          <div class="ach-num" data-target="2000" data-suffix="+">0</div>
-          <div class="ach-metric">Admission Inquiries</div>
-          <div class="ach-type">Lead / Inquiry</div>
-        </div>
-        <div class="ach-card featured">
-          <div class="ach-icon"><i class="fa-solid fa-graduation-cap"></i></div>
-          <div class="ach-num" data-target="900" data-suffix="+">0</div>
-          <div class="ach-metric">Confirmed Admissions</div>
-          <div class="ach-type">Enrollment</div>
-        </div>
-      </div>
-    </div>
+    <!-- Project cards — ScrollTrigger stagger reveal -->
+    <div class="work-grid" id="workGrid">
 
-    <!-- GROUP: NAVTTC -->
-    <div class="ach-group ach-group-special animate-in">
-      <div class="ach-group-label"><i class="fa-solid fa-bolt"></i> NAVTTC — Taurus IT Institute <span class="ach-special-badge">10-Day Campaign</span></div>
-      <div class="ach-row">
-        <div class="ach-card featured">
-          <div class="ach-icon"><i class="fa-solid fa-graduation-cap"></i></div>
-          <div class="ach-num" data-target="460" data-suffix="">0</div>
-          <div class="ach-metric">Confirmed Admissions</div>
-          <div class="ach-type">Enrollment · Full Target Met</div>
+      <!-- CARD 1: NAVTTC -->
+      <article class="work-card" data-work-card>
+        <div class="wc-top">
+          <span class="wc-badge">Featured — 10-Day Drive</span>
+          <span class="wc-industry">Skills Development</span>
         </div>
-        <div class="ach-card">
-          <div class="ach-icon"><i class="fa-solid fa-money-bill"></i></div>
-          <div class="ach-num" data-target="100" data-suffix="K">0</div>
-          <div class="ach-metric">PKR Ad Spend</div>
-          <div class="ach-type">Advertising Budget</div>
+        <div class="wc-visual" data-cursor-hover>
+          <div class="wc-visual-inner">
+            <div class="wc-icon-bg"><i class="fa-solid fa-bolt"></i></div>
+            <div class="wc-stats-overlay">
+              <div class="wco-stat"><span>460</span><small>Confirmed Admissions</small></div>
+              <div class="wco-stat"><span>10</span><small>Days</small></div>
+              <div class="wco-stat"><span>PKR 100K</span><small>Ad Spend</small></div>
+            </div>
+          </div>
         </div>
-        <div class="ach-card">
-          <div class="ach-icon"><i class="fa-solid fa-calendar-day"></i></div>
-          <div class="ach-num" data-target="10" data-suffix="">0</div>
-          <div class="ach-metric">Days to Hit Target</div>
-          <div class="ach-type">Campaign Duration</div>
+        <div class="wc-body">
+          <h3 class="wc-name">NAVTTC — Taurus IT Institute</h3>
+          <p class="wc-role">High-Velocity Admission Drive</p>
+          <ul class="wc-list">
+            <li>Full 460-student target achieved</li>
+            <li>Rapid-deployment paid advertising</li>
+            <li>10-day campaign timeline</li>
+          </ul>
         </div>
-      </div>
-    </div>
+      </article>
 
-    <!-- GROUP: SWK -->
-    <div class="ach-group animate-in">
-      <div class="ach-group-label"><i class="fa-solid fa-chalkboard-teacher"></i> Sir Waqas Khan (SWK)</div>
-      <div class="ach-row">
-        <div class="ach-card">
-          <div class="ach-icon"><i class="fa-solid fa-funnel-dollar"></i></div>
-          <div class="ach-num" data-target="4500" data-suffix="+">0</div>
-          <div class="ach-metric">Leads Generated</div>
-          <div class="ach-type">Lead</div>
+      <!-- CARD 2: SWK -->
+      <article class="work-card" data-work-card>
+        <div class="wc-top">
+          <span class="wc-industry">Education</span>
         </div>
-        <div class="ach-card featured">
-          <div class="ach-icon"><i class="fa-solid fa-users-check"></i></div>
-          <div class="ach-num" data-target="1500" data-suffix="+">0</div>
-          <div class="ach-metric">Confirmed Enrollments</div>
-          <div class="ach-type">Enrollment</div>
+        <div class="wc-visual" data-cursor-hover>
+          <div class="wc-visual-inner">
+            <div class="wc-icon-bg"><i class="fa-solid fa-chalkboard-teacher"></i></div>
+            <div class="wc-stats-overlay">
+              <div class="wco-stat"><span>4,500+</span><small>Leads Generated</small></div>
+              <div class="wco-stat"><span>1,500+</span><small>Enrollments</small></div>
+            </div>
+          </div>
         </div>
-      </div>
-    </div>
+        <div class="wc-body">
+          <h3 class="wc-name">Sir Waqas Khan (SWK)</h3>
+          <p class="wc-role">Lead Generation & Enrollment</p>
+          <ul class="wc-list">
+            <li>4,500+ verified leads</li>
+            <li>1,500+ confirmed enrollments</li>
+            <li>Online & physical class campaigns</li>
+          </ul>
+        </div>
+      </article>
 
-    <!-- GROUP: YADEA / Luxor / Al-Reef / Idrees -->
-    <div class="ach-group animate-in">
-      <div class="ach-group-label"><i class="fa-solid fa-chart-bar"></i> Other Campaigns</div>
-      <div class="ach-row ach-row-4">
-        <div class="ach-card">
-          <div class="ach-icon"><i class="fa-solid fa-broadcast-tower"></i></div>
-          <div class="ach-num" data-target="200" data-suffix="K+">0</div>
-          <div class="ach-metric">YADEA E-Bikes Audience Reach</div>
-          <div class="ach-type">Reach (Brand Awareness)</div>
+      <!-- CARD 3: Dewan + Taurus combined -->
+      <article class="work-card" data-work-card>
+        <div class="wc-top">
+          <span class="wc-industry">Education</span>
         </div>
-        <div class="ach-card">
-          <div class="ach-icon"><i class="fa-solid fa-champagne-glasses"></i></div>
-          <div class="ach-num" data-target="5000" data-suffix="+">0</div>
-          <div class="ach-metric">Luxor Banquet Inquiries</div>
-          <div class="ach-type">Inquiry</div>
+        <div class="wc-visual" data-cursor-hover>
+          <div class="wc-visual-inner">
+            <div class="wc-icon-bg"><i class="fa-solid fa-graduation-cap"></i></div>
+            <div class="wc-stats-overlay">
+              <div class="wco-stat"><span>3,500+</span><small>Total Inquiries</small></div>
+              <div class="wco-stat"><span>1,600+</span><small>Admissions</small></div>
+            </div>
+          </div>
         </div>
-        <div class="ach-card">
-          <div class="ach-icon"><i class="fa-solid fa-building"></i></div>
-          <div class="ach-num" data-target="500" data-suffix="+">0</div>
-          <div class="ach-metric">Al-Reef Builders Inquiries</div>
-          <div class="ach-type">Inquiry · Single Campaign</div>
+        <div class="wc-body">
+          <h3 class="wc-name">Dewan University + Taurus School</h3>
+          <p class="wc-role">Student Recruitment Campaigns</p>
+          <ul class="wc-list">
+            <li>DU: 1,500+ inquiries · 700+ admissions</li>
+            <li>TTS: 2,000+ inquiries · 900+ admissions</li>
+            <li>Digital campaign strategy & execution</li>
+          </ul>
         </div>
-        <div class="ach-card featured">
-          <div class="ach-icon"><i class="fa-solid fa-eye"></i></div>
-          <div class="ach-num" data-target="500" data-suffix="K+">0</div>
-          <div class="ach-metric">Idrees Electronics Views</div>
-          <div class="ach-type">View (Brand Visibility)</div>
-        </div>
-      </div>
-    </div>
+      </article>
 
+      <!-- CARD 4: BednMatt (current) -->
+      <article class="work-card work-card-active" data-work-card>
+        <div class="wc-top">
+          <span class="wc-live-badge"><span class="live-dot"></span>Current</span>
+          <span class="wc-industry">E-commerce & Retail</span>
+        </div>
+        <div class="wc-visual" data-cursor-hover>
+          <div class="wc-visual-inner">
+            <div class="wc-icon-bg"><i class="fa-solid fa-store"></i></div>
+            <div class="wc-stats-overlay">
+              <div class="wco-stat"><span>Active</span><small>Manager Role</small></div>
+              <div class="wco-stat"><span>Multi</span><small>Channel Ops</small></div>
+            </div>
+          </div>
+        </div>
+        <div class="wc-body">
+          <h3 class="wc-name">BednMatt</h3>
+          <p class="wc-role">E-commerce & Digital Marketing Manager</p>
+          <ul class="wc-list">
+            <li>Shopify + Daraz store management</li>
+            <li>Meta Ads & Daraz Ads testing</li>
+            <li>Audience research & R&D support</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- CARD 5: Idrees + YADEA -->
+      <article class="work-card" data-work-card>
+        <div class="wc-top">
+          <span class="wc-industry">Electronics · E-mobility</span>
+        </div>
+        <div class="wc-visual" data-cursor-hover>
+          <div class="wc-visual-inner">
+            <div class="wc-icon-bg"><i class="fa-solid fa-eye"></i></div>
+            <div class="wc-stats-overlay">
+              <div class="wco-stat"><span>500K+</span><small>Views</small></div>
+              <div class="wco-stat"><span>200K+</span><small>Reach</small></div>
+            </div>
+          </div>
+        </div>
+        <div class="wc-body">
+          <h3 class="wc-name">Idrees Electronics + YADEA E-Bikes</h3>
+          <p class="wc-role">Brand Awareness Campaigns</p>
+          <ul class="wc-list">
+            <li>500K+ views — Idrees Electronics</li>
+            <li>200K+ audience reach — YADEA Karachi</li>
+            <li>Digital visibility & brand awareness</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- CARD 6: Luxor + Al-Reef -->
+      <article class="work-card" data-work-card>
+        <div class="wc-top">
+          <span class="wc-industry">Hospitality · Real Estate</span>
+        </div>
+        <div class="wc-visual" data-cursor-hover>
+          <div class="wc-visual-inner">
+            <div class="wc-icon-bg"><i class="fa-solid fa-champagne-glasses"></i></div>
+            <div class="wc-stats-overlay">
+              <div class="wco-stat"><span>5,000+</span><small>Luxor Inquiries</small></div>
+              <div class="wco-stat"><span>500+</span><small>Al-Reef Inquiries</small></div>
+            </div>
+          </div>
+        </div>
+        <div class="wc-body">
+          <h3 class="wc-name">Luxor Banquet + Al-Reef Builders</h3>
+          <p class="wc-role">Lead Generation Campaigns</p>
+          <ul class="wc-list">
+            <li>5,000+ inquiries · 50+ customers — Luxor</li>
+            <li>500+ inquiries — Al-Reef (single campaign)</li>
+            <li>Event & real estate marketing</li>
+          </ul>
+        </div>
+      </article>
+
+    </div><!-- /work-grid -->
   </div>
 </section>
 
-<!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
-     PORTFOLIO SECTION
-░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
-<section id="portfolio" class="section">
+<!-- ══════════════════════════════════════════════
+     ACHIEVEMENTS — Animated counters + pinned strip
+══════════════════════════════════════════════════ -->
+<section id="achievements" class="section">
   <div class="container">
-    <div class="sec-label animate-in">Selected Work</div>
-    <h2 class="sec-title animate-in">Client <em>Portfolio</em></h2>
-    <p class="sec-desc animate-in">
-      A curated selection of engagements across diverse industries — each representing a strategic marketing or business development mandate.
+    <span class="eyebrow-tag" data-reveal>By The Numbers</span>
+    <h2 class="section-title" data-split-reveal>Performance & <em>Achievements</em></h2>
+    <p class="about-body" data-reveal style="max-width:600px;margin-bottom:52px;">
+      Each metric below is a reported outcome — inquiries, admissions, reach and views are distinct categories and are not presented as equivalent results.
     </p>
 
-    <div class="portfolio-grid">
-
-      <!-- DEWAN UNIVERSITY -->
-      <article class="p-card animate-in" data-delay="0">
-        <div class="p-card-top">
-          <div class="p-card-icon"><i class="fa-solid fa-university"></i></div>
-          <span class="p-card-industry">Education</span>
-        </div>
-        <h3 class="p-card-name">Dewan University</h3>
-        <p class="p-card-obj">Student Recruitment & Lead Generation</p>
-        <div class="p-card-stats">
-          <div class="ps-item"><span class="ps-num">1,500+</span><span class="ps-label">Admission Inquiries</span></div>
-          <div class="ps-item"><span class="ps-num">700+</span><span class="ps-label">Confirmed Admissions</span></div>
-        </div>
-        <ul class="p-card-duties">
-          <li>Digital campaign planning & execution</li>
-          <li>Student recruitment strategy</li>
-          <li>Lead generation & qualification</li>
-          <li>Admission funnel management</li>
-        </ul>
-        <div class="p-card-shine" aria-hidden="true"></div>
-      </article>
-
-      <!-- THE TAURUS SCHOOL -->
-      <article class="p-card animate-in" data-delay="80">
-        <div class="p-card-top">
-          <div class="p-card-icon"><i class="fa-solid fa-school"></i></div>
-          <span class="p-card-industry">Education</span>
-        </div>
-        <h3 class="p-card-name">The Taurus School</h3>
-        <p class="p-card-obj">Education Marketing & Enrollment Campaigns</p>
-        <div class="p-card-stats">
-          <div class="ps-item"><span class="ps-num">2,000+</span><span class="ps-label">Admission Inquiries</span></div>
-          <div class="ps-item"><span class="ps-num">900+</span><span class="ps-label">Confirmed Admissions</span></div>
-        </div>
-        <ul class="p-card-duties">
-          <li>Education marketing strategy</li>
-          <li>Enrollment campaign management</li>
-          <li>Paid digital advertising</li>
-          <li>Inquiry-to-admission pipeline</li>
-        </ul>
-        <div class="p-card-shine" aria-hidden="true"></div>
-      </article>
-
-      <!-- NAVTTC -->
-      <article class="p-card p-card-featured animate-in" data-delay="160">
-        <div class="p-card-badge">Featured — 10-Day Drive</div>
-        <div class="p-card-top">
-          <div class="p-card-icon"><i class="fa-solid fa-bolt"></i></div>
-          <span class="p-card-industry">Skills Development</span>
-        </div>
-        <h3 class="p-card-name">NAVTTC — Taurus IT Institute</h3>
-        <p class="p-card-obj">High-Velocity Admission Drive</p>
-        <div class="p-card-stats">
-          <div class="ps-item"><span class="ps-num">460</span><span class="ps-label">Confirmed Admissions</span></div>
-          <div class="ps-item"><span class="ps-num">10</span><span class="ps-label">Days</span></div>
-          <div class="ps-item"><span class="ps-num">PKR 100K</span><span class="ps-label">Ad Spend</span></div>
-        </div>
-        <ul class="p-card-duties">
-          <li>Rapid-deployment admission campaign</li>
-          <li>Paid advertising strategy & execution</li>
-          <li>Full 460-student target achieved</li>
-          <li>High-impact campaign within tight timeline</li>
-        </ul>
-        <div class="p-card-shine" aria-hidden="true"></div>
-      </article>
-
-      <!-- SWK -->
-      <article class="p-card animate-in" data-delay="240">
-        <div class="p-card-top">
-          <div class="p-card-icon"><i class="fa-solid fa-chalkboard-teacher"></i></div>
-          <span class="p-card-industry">Education</span>
-        </div>
-        <h3 class="p-card-name">Sir Waqas Khan (SWK)</h3>
-        <p class="p-card-obj">Lead Generation & Enrollment</p>
-        <div class="p-card-stats">
-          <div class="ps-item"><span class="ps-num">4,500+</span><span class="ps-label">Leads Generated</span></div>
-          <div class="ps-item"><span class="ps-num">1,500+</span><span class="ps-label">Enrollments</span></div>
-        </div>
-        <ul class="p-card-duties">
-          <li>Lead generation strategy (online & physical)</li>
-          <li>Enrollment funnel management</li>
-          <li>Digital campaign execution</li>
-          <li>Online and physical class promotions</li>
-        </ul>
-        <div class="p-card-shine" aria-hidden="true"></div>
-      </article>
-
-      <!-- YADEA -->
-      <article class="p-card animate-in" data-delay="320">
-        <div class="p-card-top">
-          <div class="p-card-icon"><i class="fa-solid fa-motorcycle"></i></div>
-          <span class="p-card-industry">Electric Mobility</span>
-        </div>
-        <h3 class="p-card-name">YADEA E-Bikes — Karachi</h3>
-        <p class="p-card-obj">Brand Awareness — Saddar Franchise</p>
-        <div class="p-card-stats">
-          <div class="ps-item"><span class="ps-num">200,000+</span><span class="ps-label">Audience Reached</span></div>
-          <div class="ps-item"><span class="ps-num">Brand</span><span class="ps-label">Awareness Focus</span></div>
-        </div>
-        <ul class="p-card-duties">
-          <li>Brand awareness campaign design</li>
-          <li>Audience targeting & reach strategy</li>
-          <li>Digital visibility for Saddar franchise</li>
-          <li>Ad campaign management</li>
-        </ul>
-        <div class="p-card-shine" aria-hidden="true"></div>
-      </article>
-
-      <!-- LUXOR -->
-      <article class="p-card animate-in" data-delay="400">
-        <div class="p-card-top">
-          <div class="p-card-icon"><i class="fa-solid fa-champagne-glasses"></i></div>
-          <span class="p-card-industry">Hospitality & Events</span>
-        </div>
-        <h3 class="p-card-name">The Luxor Banquet</h3>
-        <p class="p-card-obj">Event Marketing & Customer Acquisition</p>
-        <div class="p-card-stats">
-          <div class="ps-item"><span class="ps-num">5,000+</span><span class="ps-label">Customer Inquiries</span></div>
-          <div class="ps-item"><span class="ps-num">50+</span><span class="ps-label">Confirmed Customers</span></div>
-        </div>
-        <ul class="p-card-duties">
-          <li>Event marketing strategy</li>
-          <li>Customer inquiry generation</li>
-          <li>Banquet booking campaigns</li>
-          <li>Digital customer acquisition</li>
-        </ul>
-        <div class="p-card-shine" aria-hidden="true"></div>
-      </article>
-
-      <!-- AL-REEF -->
-      <article class="p-card animate-in" data-delay="480">
-        <div class="p-card-top">
-          <div class="p-card-icon"><i class="fa-solid fa-building-columns"></i></div>
-          <span class="p-card-industry">Real Estate</span>
-        </div>
-        <h3 class="p-card-name">Al-Reef Builders</h3>
-        <p class="p-card-obj">Real Estate Lead Generation</p>
-        <div class="p-card-stats">
-          <div class="ps-item"><span class="ps-num">500+</span><span class="ps-label">Inquiries Generated</span></div>
-          <div class="ps-item"><span class="ps-num">Single</span><span class="ps-label">Campaign</span></div>
-        </div>
-        <ul class="p-card-duties">
-          <li>Real estate marketing campaign</li>
-          <li>Qualified inquiry generation</li>
-          <li>Targeted digital advertising</li>
-          <li>Property lead funnel management</li>
-        </ul>
-        <div class="p-card-shine" aria-hidden="true"></div>
-      </article>
-
-      <!-- IDREES -->
-      <article class="p-card animate-in" data-delay="560">
-        <div class="p-card-top">
-          <div class="p-card-icon"><i class="fa-solid fa-tv"></i></div>
-          <span class="p-card-industry">Electronics</span>
-        </div>
-        <h3 class="p-card-name">Idrees Electronics</h3>
-        <p class="p-card-obj">Brand Awareness & Digital Visibility</p>
-        <div class="p-card-stats">
-          <div class="ps-item"><span class="ps-num">500,000+</span><span class="ps-label">Total Views</span></div>
-          <div class="ps-item"><span class="ps-num">Brand</span><span class="ps-label">Visibility Growth</span></div>
-        </div>
-        <ul class="p-card-duties">
-          <li>Brand awareness campaign</li>
-          <li>Digital content strategy</li>
-          <li>Audience reach & engagement</li>
-          <li>Digital visibility management</li>
-        </ul>
-        <div class="p-card-shine" aria-hidden="true"></div>
-      </article>
-
-      <!-- BEDNMATT -->
-      <article class="p-card p-card-active animate-in" data-delay="640">
-        <div class="p-card-live"><span class="live-dot"></span>Current Engagement</div>
-        <div class="p-card-top">
-          <div class="p-card-icon"><i class="fa-solid fa-store"></i></div>
-          <span class="p-card-industry">E-commerce & Retail</span>
-        </div>
-        <h3 class="p-card-name">BednMatt</h3>
-        <p class="p-card-obj">E-commerce & Digital Marketing Manager</p>
-        <div class="p-card-stats">
-          <div class="ps-item"><span class="ps-num">Active</span><span class="ps-label">Management Role</span></div>
-          <div class="ps-item"><span class="ps-num">Multi</span><span class="ps-label">Channel Ops</span></div>
-        </div>
-        <ul class="p-card-duties">
-          <li>Shopify store management</li>
-          <li>Daraz store operations</li>
-          <li>Social media management</li>
-          <li>Meta Ads & Daraz Ads testing</li>
-          <li>Audience research & R&D support</li>
-        </ul>
-        <div class="p-card-shine" aria-hidden="true"></div>
-      </article>
-
+    <div class="ach-grid">
+      <div class="ach-item" data-ach>
+        <div class="ach-num" data-target="1500" data-suffix="+">0</div>
+        <div class="ach-label">Dewan University<br/><em>Admission Inquiries</em></div>
+      </div>
+      <div class="ach-item" data-ach>
+        <div class="ach-num" data-target="700" data-suffix="+">0</div>
+        <div class="ach-label">Dewan University<br/><em>Confirmed Admissions</em></div>
+      </div>
+      <div class="ach-item" data-ach>
+        <div class="ach-num" data-target="2000" data-suffix="+">0</div>
+        <div class="ach-label">Taurus School<br/><em>Admission Inquiries</em></div>
+      </div>
+      <div class="ach-item" data-ach>
+        <div class="ach-num" data-target="900" data-suffix="+">0</div>
+        <div class="ach-label">Taurus School<br/><em>Confirmed Admissions</em></div>
+      </div>
+      <div class="ach-item ach-featured" data-ach>
+        <div class="ach-num" data-target="460" data-suffix="">0</div>
+        <div class="ach-label">NAVTTC<br/><em>Admissions in 10 Days</em></div>
+      </div>
+      <div class="ach-item" data-ach>
+        <div class="ach-num" data-target="4500" data-suffix="+">0</div>
+        <div class="ach-label">SWK<br/><em>Leads Generated</em></div>
+      </div>
+      <div class="ach-item" data-ach>
+        <div class="ach-num" data-target="1500" data-suffix="+">0</div>
+        <div class="ach-label">SWK<br/><em>Confirmed Enrollments</em></div>
+      </div>
+      <div class="ach-item" data-ach>
+        <div class="ach-num" data-target="200" data-suffix="K+">0</div>
+        <div class="ach-label">YADEA E-Bikes<br/><em>Audience Reach</em></div>
+      </div>
+      <div class="ach-item" data-ach>
+        <div class="ach-num" data-target="5000" data-suffix="+">0</div>
+        <div class="ach-label">Luxor Banquet<br/><em>Customer Inquiries</em></div>
+      </div>
+      <div class="ach-item" data-ach>
+        <div class="ach-num" data-target="500" data-suffix="+">0</div>
+        <div class="ach-label">Al-Reef Builders<br/><em>Inquiries</em></div>
+      </div>
+      <div class="ach-item ach-featured" data-ach>
+        <div class="ach-num" data-target="500" data-suffix="K+">0</div>
+        <div class="ach-label">Idrees Electronics<br/><em>Views</em></div>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
-     EXPERIENCE SECTION
-░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+<!-- ══════════════════════════════════════════════
+     EXPERIENCE TIMELINE
+══════════════════════════════════════════════════ -->
 <section id="experience" class="section section-dark">
   <div class="container">
-    <div class="sec-label animate-in">Career Journey</div>
-    <h2 class="sec-title animate-in">Professional <em>Experience</em></h2>
+    <span class="eyebrow-tag" data-reveal>Career Journey</span>
+    <h2 class="section-title" data-split-reveal>Professional <em>Experience</em></h2>
 
-    <div class="timeline">
+    <div class="timeline" id="timeline">
 
-      <!-- BednMatt — Current -->
-      <div class="tl-item animate-in-right">
-        <div class="tl-dot tl-dot-active"></div>
+      <div class="tl-item" data-tl-item>
+        <div class="tl-year">Current</div>
+        <div class="tl-connector"><div class="tl-dot tl-dot-active"></div></div>
         <div class="tl-card">
-          <div class="tl-current-badge"><span class="live-dot"></span>Current Role</div>
-          <div class="tl-header">
-            <div class="tl-company-icon"><i class="fa-solid fa-store"></i></div>
+          <div class="tl-badge live-badge"><span class="live-dot"></span>Current Role</div>
+          <div class="tl-head">
+            <span class="tl-icon"><i class="fa-solid fa-store"></i></span>
             <div>
-              <h3 class="tl-company">BednMatt</h3>
-              <div class="tl-meta"><span class="tl-role">E-commerce &amp; Digital Marketing Manager</span><span class="tl-dur">Ongoing</span></div>
+              <h3>BednMatt</h3>
+              <p class="tl-role">E-commerce &amp; Digital Marketing Manager</p>
             </div>
           </div>
           <ul class="tl-list">
             <li>Shopify and Daraz store management</li>
-            <li>Social media content and community management</li>
             <li>Meta Ads and Daraz Ads campaign testing</li>
-            <li>Audience research and market analysis</li>
-            <li>R&amp;D support for channel evaluation and expansion</li>
+            <li>Audience research and R&amp;D support</li>
+            <li>Social media content and community management</li>
           </ul>
         </div>
       </div>
 
-      <!-- Groow Digital Studio -->
-      <div class="tl-item animate-in-left">
-        <div class="tl-dot"></div>
+      <div class="tl-item" data-tl-item>
+        <div class="tl-year">1+ Yr</div>
+        <div class="tl-connector"><div class="tl-dot"></div></div>
         <div class="tl-card">
-          <div class="tl-header">
-            <div class="tl-company-icon"><i class="fa-solid fa-rocket"></i></div>
+          <div class="tl-head">
+            <span class="tl-icon"><i class="fa-solid fa-rocket"></i></span>
             <div>
-              <h3 class="tl-company">Groow Digital Studio</h3>
-              <div class="tl-meta"><span class="tl-role">Manager · Business Advisor · Digital Marketing Expert</span><span class="tl-dur">1+ Year</span></div>
+              <h3>Groow Digital Studio</h3>
+              <p class="tl-role">Manager · Business Advisor · Digital Marketing Expert</p>
             </div>
           </div>
           <ul class="tl-list">
             <li>Digital marketing operations and campaign management</li>
-            <li>Business guidance and strategic direction for the agency</li>
-            <li>Client acquisition and business development initiatives</li>
+            <li>Client acquisition and business development</li>
             <li>Marketing strategy formulation and execution</li>
-            <li>Operational growth and team management</li>
-            <li>High-level business decision-making support</li>
+            <li>Operational growth and high-level decision-making</li>
           </ul>
         </div>
       </div>
 
-      <!-- CONSELINK -->
-      <div class="tl-item animate-in-right">
-        <div class="tl-dot"></div>
+      <div class="tl-item" data-tl-item>
+        <div class="tl-year">Ongoing</div>
+        <div class="tl-connector"><div class="tl-dot"></div></div>
         <div class="tl-card">
-          <div class="tl-header">
-            <div class="tl-company-icon"><i class="fa-solid fa-scale-balanced"></i></div>
+          <div class="tl-head">
+            <span class="tl-icon"><i class="fa-solid fa-scale-balanced"></i></span>
             <div>
-              <h3 class="tl-company">CONSELINK</h3>
-              <div class="tl-meta"><span class="tl-role">Digital Product &amp; Business Development Consultant</span></div>
+              <h3>CONSELINK</h3>
+              <p class="tl-role">Digital Product &amp; Business Development Consultant</p>
             </div>
           </div>
-          <p class="tl-desc">Legal technology platform with multi-portal architecture:</p>
           <div class="tl-portals">
-            <span><i class="fa-solid fa-shield-halved"></i> Super Admin</span>
-            <span><i class="fa-solid fa-user"></i> Client Portal</span>
-            <span><i class="fa-solid fa-landmark"></i> Banking Portal</span>
-            <span><i class="fa-solid fa-briefcase"></i> Corporate Portal</span>
-            <span><i class="fa-solid fa-gavel"></i> Lawyer Portal</span>
-            <span><i class="fa-solid fa-handshake-angle"></i> Mediation Portal</span>
+            <span><i class="fa-solid fa-shield-halved"></i>Super Admin</span>
+            <span><i class="fa-solid fa-user"></i>Client Portal</span>
+            <span><i class="fa-solid fa-landmark"></i>Banking Portal</span>
+            <span><i class="fa-solid fa-briefcase"></i>Corporate Portal</span>
+            <span><i class="fa-solid fa-gavel"></i>Lawyer Portal</span>
+            <span><i class="fa-solid fa-handshake-angle"></i>Mediation Portal</span>
           </div>
           <ul class="tl-list">
-            <li>Business requirements analysis</li>
-            <li>Platform architecture planning</li>
-            <li>Workflow development &amp; documentation</li>
-            <li>Technical development planning</li>
-            <li>Business model structuring</li>
+            <li>Business requirements analysis and architecture planning</li>
+            <li>Workflow development and business model structuring</li>
           </ul>
         </div>
       </div>
 
-      <!-- Modaway -->
-      <div class="tl-item animate-in-left">
-        <div class="tl-dot"></div>
+      <div class="tl-item" data-tl-item>
+        <div class="tl-year">~2 Yrs</div>
+        <div class="tl-connector"><div class="tl-dot"></div></div>
         <div class="tl-card">
-          <div class="tl-header">
-            <div class="tl-company-icon"><i class="fa-solid fa-industry"></i></div>
+          <div class="tl-head">
+            <span class="tl-icon"><i class="fa-solid fa-industry"></i></span>
             <div>
-              <h3 class="tl-company">Modaway Garments Sourcing</h3>
-              <div class="tl-meta"><span class="tl-role">Assistant Manager</span><span class="tl-dur">~2 Years</span></div>
+              <h3>Modaway Garments Sourcing</h3>
+              <p class="tl-role">Assistant Manager</p>
             </div>
           </div>
           <ul class="tl-list">
             <li>Garment sourcing operations management</li>
             <li>Vendor coordination and supply chain oversight</li>
-            <li>Operational workflow management</li>
             <li>Cross-functional team coordination</li>
           </ul>
         </div>
@@ -687,174 +610,145 @@
   </div>
 </section>
 
-<!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
-     EXPERTISE SECTION
-░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+<!-- ══════════════════════════════════════════════
+     EXPERTISE
+══════════════════════════════════════════════════ -->
 <section id="expertise" class="section">
   <div class="container">
-    <div class="sec-label animate-in">Core Capabilities</div>
-    <h2 class="sec-title animate-in">Skills &amp; <em>Expertise</em></h2>
+    <span class="eyebrow-tag" data-reveal>Core Capabilities</span>
+    <h2 class="section-title" data-split-reveal>Skills &amp; <em>Expertise</em></h2>
 
-    <div class="expertise-grid">
-
-      <!-- Digital Marketing -->
-      <div class="exp-col animate-in" data-delay="0">
-        <div class="exp-col-header">
-          <div class="exp-col-icon"><i class="fa-solid fa-bullhorn"></i></div>
+    <div class="exp-grid">
+      <div class="exp-col" data-reveal-left>
+        <div class="exp-col-head">
+          <i class="fa-solid fa-bullhorn"></i>
           <h3>Digital Marketing</h3>
         </div>
-        <div class="exp-skills">
-          <div class="exp-skill"><i class="fa-solid fa-check"></i>Digital Marketing Strategy</div>
-          <div class="exp-skill"><i class="fa-solid fa-check"></i>Meta Ads &amp; Paid Advertising</div>
-          <div class="exp-skill"><i class="fa-solid fa-check"></i>Lead Generation</div>
-          <div class="exp-skill"><i class="fa-solid fa-check"></i>Customer Acquisition</div>
-          <div class="exp-skill"><i class="fa-solid fa-check"></i>Student Recruitment</div>
-          <div class="exp-skill"><i class="fa-solid fa-check"></i>Brand Awareness Campaigns</div>
-          <div class="exp-skill"><i class="fa-solid fa-check"></i>Campaign Planning &amp; Optimization</div>
-          <div class="exp-skill"><i class="fa-solid fa-check"></i>Social Media Management</div>
+        <div class="exp-tags">
+          <span>Digital Marketing Strategy</span>
+          <span>Meta Ads &amp; Paid Advertising</span>
+          <span>Lead Generation</span>
+          <span>Customer Acquisition</span>
+          <span>Student Recruitment</span>
+          <span>Brand Awareness</span>
+          <span>Campaign Optimization</span>
+          <span>Social Media Management</span>
         </div>
       </div>
-
-      <!-- E-commerce -->
-      <div class="exp-col animate-in" data-delay="120">
-        <div class="exp-col-header">
-          <div class="exp-col-icon"><i class="fa-solid fa-cart-shopping"></i></div>
+      <div class="exp-col" data-reveal>
+        <div class="exp-col-head">
+          <i class="fa-solid fa-cart-shopping"></i>
           <h3>E-commerce</h3>
         </div>
-        <div class="exp-skills">
-          <div class="exp-skill"><i class="fa-solid fa-check"></i>Shopify Store Management</div>
-          <div class="exp-skill"><i class="fa-solid fa-check"></i>Daraz Store Management</div>
-          <div class="exp-skill"><i class="fa-solid fa-check"></i>E-commerce Operations</div>
-          <div class="exp-skill"><i class="fa-solid fa-check"></i>Audience Research &amp; Testing</div>
-          <div class="exp-skill"><i class="fa-solid fa-check"></i>Marketplace Ads Management</div>
+        <div class="exp-tags">
+          <span>Shopify Store Management</span>
+          <span>Daraz Store Management</span>
+          <span>E-commerce Operations</span>
+          <span>Audience Research &amp; Testing</span>
+          <span>Marketplace Ads Management</span>
         </div>
       </div>
-
-      <!-- Business Development -->
-      <div class="exp-col animate-in" data-delay="240">
-        <div class="exp-col-header">
-          <div class="exp-col-icon"><i class="fa-solid fa-chess"></i></div>
+      <div class="exp-col" data-reveal-right>
+        <div class="exp-col-head">
+          <i class="fa-solid fa-chess-king"></i>
           <h3>Business Development</h3>
         </div>
-        <div class="exp-skills">
-          <div class="exp-skill"><i class="fa-solid fa-check"></i>Business Development</div>
-          <div class="exp-skill"><i class="fa-solid fa-check"></i>Business Advisory</div>
-          <div class="exp-skill"><i class="fa-solid fa-check"></i>Strategic Planning</div>
-          <div class="exp-skill"><i class="fa-solid fa-check"></i>Business Requirements Analysis</div>
-          <div class="exp-skill"><i class="fa-solid fa-check"></i>Platform Architecture Planning</div>
-          <div class="exp-skill"><i class="fa-solid fa-check"></i>Workflow Development</div>
-          <div class="exp-skill"><i class="fa-solid fa-check"></i>Technical Development Planning</div>
-          <div class="exp-skill"><i class="fa-solid fa-check"></i>Business Model Structuring</div>
-          <div class="exp-skill"><i class="fa-solid fa-check"></i>Managerial &amp; Operational Coordination</div>
+        <div class="exp-tags">
+          <span>Business Development</span>
+          <span>Business Advisory</span>
+          <span>Strategic Planning</span>
+          <span>Requirements Analysis</span>
+          <span>Platform Architecture</span>
+          <span>Workflow Development</span>
+          <span>Business Model Structuring</span>
+          <span>Operational Coordination</span>
         </div>
       </div>
-
     </div>
   </div>
 </section>
 
-<!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
-     CONTACT SECTION
-░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
-<section id="contact" class="section section-dark">
-  <div class="contact-bg-glow" aria-hidden="true"></div>
+<!-- ══════════════════════════════════════════════
+     CONTACT FOOTER
+══════════════════════════════════════════════════ -->
+<section id="contact" class="section section-dark contact-section">
+  <div class="contact-glow" aria-hidden="true"></div>
   <div class="container">
-    <div class="sec-label animate-in">Get In Touch</div>
-    <h2 class="sec-title animate-in">Let's Build <em>Something That Grows</em></h2>
-    <p class="sec-desc animate-in">
-      Have a business goal? Whether it's digital marketing, business development or e-commerce — let's connect and make it happen.
-    </p>
 
-    <div class="contact-layout">
-
-      <div class="contact-info">
-        <div class="ci-item animate-in-left">
-          <div class="ci-icon"><i class="fa-solid fa-phone"></i></div>
-          <div>
-            <span class="ci-label">Phone / WhatsApp</span>
-            <a href="https://wa.me/923092586123" class="ci-value">+92 309 2586123</a>
-          </div>
-        </div>
-        <div class="ci-item animate-in-left" data-delay="80">
-          <div class="ci-icon"><i class="fa-solid fa-envelope"></i></div>
-          <div>
-            <span class="ci-label">Email</span>
-            <a href="mailto:alisalarpro@gmail.com" class="ci-value">alisalarpro@gmail.com</a>
-          </div>
-        </div>
-        <div class="ci-item animate-in-left" data-delay="160">
-          <div class="ci-icon"><i class="fa-brands fa-linkedin-in"></i></div>
-          <div>
-            <span class="ci-label">LinkedIn</span>
-            <a href="https://www.linkedin.com/in/ali-salar-58a7093a2/" target="_blank" rel="noopener" class="ci-value">linkedin.com/in/ali-salar</a>
-          </div>
-        </div>
-        <div class="ci-item animate-in-left" data-delay="240">
-          <div class="ci-icon"><i class="fa-solid fa-location-dot"></i></div>
-          <div>
-            <span class="ci-label">Location</span>
-            <span class="ci-value">Karachi, Pakistan</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="contact-actions animate-in-right">
-        <a href="https://wa.me/923092586123" target="_blank" rel="noopener" class="cta-btn cta-wa">
+    <!-- Big CTA headline — split-word reveal -->
+    <div class="contact-cta-wrap">
+      <h2 class="contact-headline" data-split-reveal>
+        Have a goal?<br/>
+        <em>Let's build</em><br/>
+        something that grows.
+      </h2>
+      <div class="contact-actions" data-reveal>
+        <a href="https://wa.me/923092586123" target="_blank" rel="noopener" class="cta-big magnetic-btn" data-magnetic>
           <i class="fa-brands fa-whatsapp"></i>
-          <span>Chat on WhatsApp</span>
-          <i class="fa-solid fa-arrow-right cta-arrow"></i>
+          <span>WhatsApp</span>
         </a>
-        <a href="mailto:alisalarpro@gmail.com" class="cta-btn cta-email">
+        <a href="mailto:alisalarpro@gmail.com" class="cta-big magnetic-btn" data-magnetic>
           <i class="fa-solid fa-envelope"></i>
-          <span>Send an Email</span>
-          <i class="fa-solid fa-arrow-right cta-arrow"></i>
+          <span>Email Me</span>
         </a>
-        <a href="https://www.linkedin.com/in/ali-salar-58a7093a2/" target="_blank" rel="noopener" class="cta-btn cta-li">
+        <a href="https://www.linkedin.com/in/ali-salar-58a7093a2/" target="_blank" rel="noopener" class="cta-big magnetic-btn" data-magnetic>
           <i class="fa-brands fa-linkedin-in"></i>
-          <span>Connect on LinkedIn</span>
-          <i class="fa-solid fa-arrow-right cta-arrow"></i>
+          <span>LinkedIn</span>
         </a>
       </div>
-
     </div>
-  </div>
-</section>
 
-<!-- ░░░ FOOTER ░░░ -->
-<footer id="footer">
-  <div class="container">
-    <div class="footer-inner">
-      <div class="footer-brand">
-        <span class="footer-name">ALI SALAR</span>
-        <p class="footer-title">Digital Marketing Specialist · Business Development Professional<br>E-commerce Manager · Business Growth Advisor</p>
+    <!-- Contact details -->
+    <div class="contact-details" data-reveal>
+      <div class="cd-item">
+        <span class="cd-label">Phone / WhatsApp</span>
+        <a href="https://wa.me/923092586123" class="cd-val">+92 309 2586123</a>
       </div>
-      <nav class="footer-nav" aria-label="Footer Navigation">
-        <a href="#hero">Home</a>
+      <div class="cd-item">
+        <span class="cd-label">Email</span>
+        <a href="mailto:alisalarpro@gmail.com" class="cd-val">alisalarpro@gmail.com</a>
+      </div>
+      <div class="cd-item">
+        <span class="cd-label">LinkedIn</span>
+        <a href="https://www.linkedin.com/in/ali-salar-58a7093a2/" target="_blank" rel="noopener" class="cd-val">linkedin.com/in/ali-salar</a>
+      </div>
+      <div class="cd-item">
+        <span class="cd-label">Location</span>
+        <span class="cd-val">Karachi, Pakistan</span>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Footer bar -->
+  <div class="footer-bar">
+    <div class="container footer-bar-inner">
+      <span class="footer-name">ALI <span class="accent">SALAR</span></span>
+      <nav class="footer-nav" aria-label="Footer links">
         <a href="#about">About</a>
-        <a href="#achievements">Achievements</a>
-        <a href="#portfolio">Portfolio</a>
+        <a href="#work">Work</a>
+        <a href="#achievements">Results</a>
         <a href="#experience">Experience</a>
-        <a href="#expertise">Expertise</a>
         <a href="#contact">Contact</a>
       </nav>
-      <div class="footer-socials">
-        <a href="https://www.linkedin.com/in/ali-salar-58a7093a2/" target="_blank" rel="noopener" aria-label="LinkedIn" class="fsoc"><i class="fa-brands fa-linkedin-in"></i></a>
-        <a href="https://wa.me/923092586123" target="_blank" rel="noopener" aria-label="WhatsApp" class="fsoc"><i class="fa-brands fa-whatsapp"></i></a>
-        <a href="mailto:alisalarpro@gmail.com" aria-label="Email" class="fsoc"><i class="fa-solid fa-envelope"></i></a>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <p>&copy; <span id="copy-year">2026</span> Ali Salar. All rights reserved.</p>
-      <p><a href="mailto:alisalarpro@gmail.com">alisalarpro@gmail.com</a> &nbsp;·&nbsp; Karachi, Pakistan</p>
+      <span class="footer-copy">&copy; <span id="fyear">2026</span> Ali Salar</span>
     </div>
   </div>
-</footer>
+</section>
 
 <!-- Back to Top -->
-<button id="back-top" aria-label="Back to top" title="Back to top">
-  <i class="fa-solid fa-chevron-up"></i>
+<button id="btt" aria-label="Back to top" title="Back to top">
+  <i class="fa-solid fa-arrow-up"></i>
 </button>
 
-<script src="js/script.js"></script>
+<!-- ══════════════════════════════════════════════
+     GSAP 3 + ScrollTrigger via CDN
+     npm: npm install gsap  |  import { gsap } from "gsap";
+══════════════════════════════════════════════════ -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" crossorigin="anonymous"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" crossorigin="anonymous"></script>
+
+<!-- Main animation file -->
+<script src="js/gsap-animations.js"></script>
 </body>
 </html>
